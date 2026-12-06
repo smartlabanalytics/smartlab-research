@@ -13,7 +13,7 @@ window.LAB_DATA = {
   ],
   "people": [
     {
-      "title": "Dr. Phi-Hung Nguyen ",
+      "title": "Dr. Nguyen Phi Hung",
       "title_vi": "TS. Nguyễn Phi Hùng",
       "description": "Founder & Research Lead",
       "description_vi": "Nhà sáng lập và phụ trách nghiên cứu",
@@ -196,5 +196,7 @@ window.LAB_DATA = {
       "image": "",
       "year": ""
     }
-  ]
+  ],
+  "recognition": [],
+  "events": []
 };
