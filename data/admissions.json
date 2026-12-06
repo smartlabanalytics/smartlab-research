@@ -1,0 +1,145 @@
+{
+  "enabled": true,
+  "opening": "2026-12-15",
+  "firstCohort": "2027-01-15",
+  "rolling": true,
+  "inquiry": "mentorship-inquiry.html",
+  "academy": "mentorship.html",
+  "cohorts": [
+    {
+      "date": "2026-12-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-01-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-02-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-03-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-04-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-05-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-06-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-07-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-08-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-09-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-10-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-11-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    },
+    {
+      "date": "2027-12-15",
+      "status": "planned",
+      "topic": "All short courses",
+      "topic_vi": "Tất cả khóa ngắn hạn",
+      "closedCourses": []
+    }
+  ],
+  "trainingDecember": "full",
+  "yearFull": false,
+  "courses": [
+    {
+      "id": "C01",
+      "title": "Research Design & Statistics"
+    },
+    {
+      "id": "C02",
+      "title": "PLS-SEM & CB-SEM"
+    },
+    {
+      "id": "C03",
+      "title": "QCA, NCA & IPMA"
+    },
+    {
+      "id": "C04",
+      "title": "Fuzzy Sets & MCDM"
+    },
+    {
+      "id": "C05",
+      "title": "DEA & Productivity Analysis"
+    },
+    {
+      "id": "C06",
+      "title": "AI & Predictive Analytics"
+    },
+    {
+      "id": "C07",
+      "title": "Social Network Analysis"
+    },
+    {
+      "id": "C08",
+      "title": "Bibliometrics & Systematic Review"
+    },
+    {
+      "id": "C09",
+      "title": "Choice Experiments & Econometrics"
+    },
+    {
+      "id": "C10",
+      "title": "Academic Publishing & Open Science"
+    }
+  ]
+}
