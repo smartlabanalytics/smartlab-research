@@ -1,0 +1,9 @@
+﻿id,title,title_vi,description,description_vi,methods,status,visibility,sort_order
+RP01,AI & Educational Management,AI và quản lý giáo dục,"Teacher readiness, AI adoption and responsible implementation.","Mức độ sẵn sàng của giáo viên, tiếp nhận AI và triển khai có trách nhiệm.",Fuzzy Delphi; BWM; SEM; QCA,proposed,published,1
+RP02,Sustainable Supply Chain & Logistics,Chuỗi cung ứng và logistics bền vững,"Resilience, procurement and logistics corridors.","Khả năng phục hồi, mua hàng và hành lang logistics.",Fuzzy MCDM; DEA; ISM,proposed,published,2
+RP03,Carbon & Environmental Intelligence,Carbon và phân tích môi trường,"Carbon MRV, Scope 3, soil and environmental sustainability.","MRV carbon, Scope 3, đất và bền vững môi trường.",MCDM; DEA; Data Analytics,proposed,published,3
+RP04,Strategic Growth & Innovation,Tăng trưởng chiến lược và đổi mới,"M&A, alliances and strategic decision making.","M&A, liên minh và ra quyết định chiến lược.",Fuzzy MCDM; SEM,proposed,published,4
+RP05,Consumer Behaviour & Digital Marketing,Hành vi tiêu dùng và marketing số,"Gen Z, persuasive communication and digital choices.","Gen Z, truyền thông thuyết phục và lựa chọn số.",SEM; QCA; ANN; CBC,proposed,published,5
+RP06,Social Networks & Open Innovation,Mạng lưới xã hội và đổi mới mở,Collaboration networks and knowledge exchange.,Mạng lưới hợp tác và trao đổi tri thức.,SNA; ERGM; QAP,proposed,published,6
+RP07,Scientific Intelligence,Phân tích khoa học,"Research trends, evidence synthesis and knowledge mapping.","Xu hướng nghiên cứu, tổng hợp bằng chứng và bản đồ tri thức.",Bibliometrics; SLR; NLP,proposed,published,7
+RP08,Economic & Industrial Resilience,Khả năng phục hồi kinh tế và công nghiệp,"Productivity, efficiency and temporal configurations.","Năng suất, hiệu quả và cấu hình theo thời gian.",DEA; Temporal QCA; Econometrics,proposed,published,8
