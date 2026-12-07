@@ -1,0 +1,1 @@
+window.SMARTLAB_FORMS = {certificate: 'https://docs.google.com/forms/d/e/1FAIpQLSccmCdeD_NBUY4i348IrUv4mxHqR3cUDatlzISAt96qrXwJcw/viewform', recommendation: 'https://docs.google.com/forms/d/e/1FAIpQLSccmCdeD_NBUY4i348IrUv4mxHqR3cUDatlzISAt96qrXwJcw/viewform'};
