@@ -1,0 +1,4 @@
+SMART Lab V4.4 FINAL — PUBLIC ONLY
+Use PATCH for an existing website: upload verify.html, verify.css, verify.js and student-services/ to the repository root. Preserve data/certificates.csv and all existing data. FULL is based on V4.2 Lite FULL, not a live repository snapshot. Back up existing repository before using FULL. Do not overwrite existing registry with the empty starter file.
+Export Public Registry from private V4.4.0; merge with existing data/certificates.csv by ID, retaining older records and applying confirmed revocations. Never upload private registry, signature, student responses, or issuer software. Registry header: id,recipient,type,activity,date,issuer,status. Keep recipient and activity blank. Recommendation letters remain private.
+Verify the actual GitHub Pages URL matches the private issuer verification URL before issuing. QR links use verify.html?code=ID. Test a real published ID and a nonexistent ID. No automatic sync.
