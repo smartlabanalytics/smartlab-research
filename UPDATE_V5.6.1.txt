@@ -1,0 +1,8 @@
+SMART Lab V5.6.1 — maintenance candidate
+Upload PATCH into repository root, retaining folder paths. No CSV overwritten.
+Fixed missing CSS references, six HTML document structures, shared navigation and legacy metadata URL.
+Incomplete Issued certificate now returns unconfirmed; complete registry privately before publishing.
+Confirm official email (869 or 8696) before changing.
+Back up and manually remove old ZIP files from data/ after checking dependencies; public git history may retain them.
+Draft CSV rows and certificate data remain public; move private data to a private store, not merely hidden UI.
+No V5.7 features. Browser test blocked by environment policy.
