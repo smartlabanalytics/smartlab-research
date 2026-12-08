@@ -1,0 +1,1 @@
+Upload the five patch files to repository root after V5.1. No CSV changes. Featured publications require ReviewStatus=approved after manual verification; candidate records are provisional. Country counts reflect public profiles only. Refresh Home after deployment. Browser testing not performed.
