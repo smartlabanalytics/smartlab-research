@@ -1,0 +1,2 @@
+V5.5 Research Opportunities
+Upload all five PATCH files to repository root after V5.4. No CSV changes. Published research programmes are expressions of interest, not confirmed vacancies. Email draft uses existing V5.4 address smartlab8696@gmail.com; confirm before deployment. No server submission or storage.
