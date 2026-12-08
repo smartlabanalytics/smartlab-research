@@ -1,0 +1,1 @@
+Upload all PATCH files to repository root after V5.5. Ctrl+F5. Search / Ctrl+K. Public mentors and approved publications only; no certificate or applicant records indexed. Results for courses, research and publications link to category lists. Test on GitHub Pages. No CSV changes.
