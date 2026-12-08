@@ -1,0 +1,2 @@
+SMART Lab V5.0 Premium – Home & Navigation
+Upload index.html, minimal.js, premium-v50.css to repository root. Existing V4.5 required. No data files changed. Other pages retain existing layout. Test Home, EN/VI, menu, leadership, admissions and student services after deployment.
