@@ -1,0 +1,1 @@
+V5.6.2: upload PATCH over V5.6.1. Five navigation groups, editorial home, leadership and research metrics moved to About/Research, marquee removed from shared pages. CSV and form configuration unchanged. No SEO upgrade. Browser acceptance testing required.
