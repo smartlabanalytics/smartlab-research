@@ -1,0 +1,2 @@
+SMART Lab V4.5 Leadership Showcase
+Upload the five files in PATCH to repository root, replacing existing files. Keep data and assets unchanged. FULL is based on supplied repository snapshot. Do not overwrite newer certificate registry. Test Home, language, carousel, profile links and mobile after deployment.
