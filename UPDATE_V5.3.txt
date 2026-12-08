@@ -1,0 +1,4 @@
+SMART Lab V5.3 — upload all patch files to repository root after V5.2.
+Profiles use profile.html?member=<id> and only published mentors.csv records.
+No CSV changes. Draft rows in public CSV are still publicly downloadable; do not store confidential information there.
+Profile pages use noindex because metadata is client-rendered; individual social previews are not generated.
