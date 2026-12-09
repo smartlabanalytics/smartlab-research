@@ -1,0 +1,2 @@
+V6.0 Heritage & Strategic Transformation — base V5.6.3
+Upload PATCH contents to existing repository root, commit. Do not rename repository. Keep original ZIP offline. FULL includes original archive and management files for backup; prefer PATCH for deployment. Review public files for consent and privacy. Test Home, About EN/VI, menus, leadership, publications, admissions, consulting, forms, verification. Existing Google Forms URLs and data unchanged. Rollback via previous Git commit. No live deployment performed.

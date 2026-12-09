@@ -1,0 +1,1 @@
+(()=>{let v='en';try{v=localStorage.getItem('smartlab-language')==='vi'?'vi':'en'}catch{};const b=document.getElementById('lang');function render(){document.documentElement.lang=v;b.textContent=v==='vi'?'EN':'VI';}b.onclick=()=>{v=v==='vi'?'en':'vi';try{localStorage.setItem('smartlab-language',v)}catch{}render()};render()})();
