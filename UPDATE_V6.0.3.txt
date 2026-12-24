@@ -1,0 +1,35 @@
+SMARTRIVIA LAB — V6.0.3 QA / STABILITY RELEASE
+24 December 2026
+
+Prerequisite for PATCH: repository is at V6.0.2
+Base commit: 3ecca145fdeae8078b1c2894f4d960315962f68f
+
+PATCH UPDATE (recommended)
+1. Back up your repository or create a backup branch.
+2. Extract SMARTRIVIA_V6.0.3_PATCH.zip.
+3. Copy all extracted files into the repository ROOT, maintaining folders.
+   Replace existing files with the same relative paths.
+   Do not upload the ZIP as a file into the website.
+4. Review changed files and commit, e.g. "SMARTRIVIA V6.0.3 QA and stability fixes".
+5. Push to the configured GitHub Pages publishing branch.
+6. Check the GitHub Pages deployment status and reload with cache bypass.
+7. Test homepage, About, Research, Mentor, Catalogue, Directory, Verify,
+   Academy, Admissions, and Student Services on desktop and mobile.
+
+FULL UPDATE
+SMARTRIVIA_V6.0.3_FULL.zip is the complete static website source.
+Use for a new checkout or restoration. Do not overwrite the .git folder or
+unrelated unpublished changes. All existing source assets and CSVs are included.
+
+LOCAL TEST
+  python -m pip install playwright
+  python -m playwright install chromium
+  python tests/regression.py
+
+Expected result: see tests/qa-results.json and QA_REPORT_V6.0.3.md.
+The suite uses an isolated local server and does not submit real forms.
+
+GitHub: https://github.com/smartlabanalytics/smartlab-research
+Live:   https://smartlabanalytics.github.io/smartlab-research/
+
+Rollback: restore your backup branch or revert the release commit.

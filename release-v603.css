@@ -1,0 +1,74 @@
+/* SMARTRIVIA 6.0.3 — common navigation, accessibility and layout fixes. */
+:root{--sl-nav-ink:#142c43;--sl-nav-accent:#bd4c0d;--sl-nav-line:#dce4e9}
+html{scroll-padding-top:95px}body{margin:0;min-width:0}*,*::before,*::after{box-sizing:border-box}
+#sl-global.sl-global{position:sticky;top:0;z-index:100;background:#fff;color:var(--sl-nav-ink);padding:0;border:none;border-bottom:1px solid var(--sl-nav-line);width:100%;max-width:none;margin:0;display:block;text-align:left}
+#sl-global .sl-navwrap{max-width:1280px;width:100%;margin:auto;display:flex;flex-wrap:nowrap;align-items:center;gap:16px;padding:12px 24px;position:relative}
+#sl-global .sl-brand{color:var(--sl-nav-ink);font:800 clamp(18px,2vw,25px)/1.2 system-ui,sans-serif;letter-spacing:-.9px;text-decoration:none;white-space:nowrap;flex-shrink:0}
+#sl-global .sl-brand span{color:#e86a17}
+#sl-global #sl-nav{display:flex;align-items:center;justify-content:flex-end;flex:1 1 auto;gap:clamp(12px,1.55vw,24px);margin:0 0 0 auto;padding:0;border:0;background:transparent;box-shadow:none;position:static;max-height:none;overflow:visible;flex-wrap:nowrap}
+#sl-global #sl-nav summary,#sl-global #sl-nav a{font:600 14px/1.35 system-ui,sans-serif;color:var(--sl-nav-ink);text-decoration:none}
+#sl-global .sl-mega{position:relative;margin:0;padding:0;border:0}
+#sl-global .sl-mega summary{list-style:none;cursor:pointer;display:flex;gap:6px;align-items:center;min-height:44px;white-space:nowrap}
+#sl-global .sl-mega summary::-webkit-details-marker{display:none}
+#sl-global .sl-mega summary::after{content:'▾';font-size:11px}
+#sl-global .sl-mega summary.sl-current{color:var(--sl-nav-accent)}
+#sl-global .sl-mega-panel{position:absolute;right:0;top:100%;min-width:240px;width:max-content;max-width:320px;display:grid;background:#fff;border:1px solid var(--sl-nav-line);padding:8px;border-radius:10px;box-shadow:0 12px 32px #142c4324}
+#sl-global .sl-mega-panel a{display:flex;align-items:center;padding:9px 12px;min-height:44px;white-space:normal;overflow-wrap:anywhere}
+#sl-global .sl-mega-panel a:hover,#sl-global .sl-mega-panel a[aria-current]{background:#f8ede5;color:#9f3e0a;border-radius:6px}
+#sl-global details:not([open])>.sl-mega-panel{display:none}
+#sl-global .sl-controls{display:flex;gap:8px;align-items:center;flex-shrink:0}
+#sl-global button{font:600 14px/1 system-ui,sans-serif;color:var(--sl-nav-ink);min-width:44px;height:44px;padding:0 8px;display:inline-grid;place-items:center;background:#fff;border:1px solid var(--sl-nav-line);border-radius:7px;margin:0;cursor:pointer;flex-shrink:0}
+#sl-global .sl-search-trigger svg{width:20px;height:20px;display:block}
+#sl-global #sl-menu{display:none}
+#sl-global .sl-legacy[hidden],#sl-back-top[hidden]{display:none!important}
+html:not(.sl-js) #sl-global .sl-controls,html:not(.sl-js) #sl-global #sl-menu{display:none}
+#sl-global :focus-visible,#sl-back-top:focus-visible{outline:3px solid #b84b13;outline-offset:3px}
+#sl-back-top{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:90;width:44px;height:44px;border-radius:50%;border:1px solid #dce4e9;background:#142c43;color:white;display:grid;place-items:center;font:22px/1 system-ui;cursor:pointer;box-shadow:0 4px 15px #142c4330;padding:0}
+body>footer{width:100%;max-width:none;margin:0;background:#142c43;color:#eef4f8;padding:24px max(20px,calc((100% - 1152px)/2));overflow-wrap:anywhere}
+body>footer a,body>footer small{color:#eef4f8}body>footer a:not(.sl-impact-icons a){display:inline-flex;align-items:center;min-height:44px}
+#footlinks{display:flex;flex-wrap:wrap;gap:4px 24px}
+.sl-page-banner{background:#142c43;color:white;padding:32px max(20px,calc((100% - 1100px)/2));margin:0;border-radius:0}
+.sl-page-banner h1,.sl-page-banner p{color:white}.sl-page-banner strong{color:#ffbd91}
+.sl-page-banner .btn{display:inline-block;color:white;background:#ad410b}
+html[lang=vi] body:has(#main) .sl-premium-hero h1,html[lang=vi] .sl-editorial h2,html[lang=vi] .collab h2,html[lang=vi] .v6-about-hero h1{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-weight:650;letter-spacing:-.035em}
+.sl-capabilities .card,.sectioncards .card{position:relative;display:flex;flex-direction:column;min-width:0;padding-right:56px}
+.sl-capabilities .card .arrow,.sectioncards .card .arrow{position:absolute;right:20px;bottom:20px;margin:0;line-height:1;font-size:22px}
+.sl-textlink{display:inline-flex;align-items:center;min-height:44px}
+.sl-portrait-strip img[src$="lan-anh-nguyen.webp"]{object-fit:contain;object-position:center;background:#e1e8eb}
+.collab .btn,.actions .btn{text-align:center;white-space:normal}
+.sl-search-dialog .sl-search-head button{color:#142c43;background:white;min-height:44px;min-width:44px;line-height:1}
+.sl-search-dialog input,.sl-search-dialog select{min-width:0}
+.sl-catalog main,.sl-directory main{width:100%;min-width:0;overflow-wrap:anywhere}
+.sl-catalog .toolbar>*{min-width:0;flex:1 1 180px}
+.sl-catalog select,.sl-directory select,.sl-directory input,.sl-catalog input{max-width:100%;min-width:0}
+.sl-catalog .tile,.sl-directory .tile{min-width:0}
+.sl-mentorship .academy-hero h1{color:white;font-size:clamp(28px,4vw,48px);line-height:1.15;margin:12px 0}
+.sl-admissions-2027 #cohorts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sl-admissions-2027 #cohorts article{min-width:0;overflow-wrap:anywhere}
+.sl-admissions-2027 #cohorts article:last-child:nth-child(3n+1){grid-column:1/-1}
+@media(max-width:1020px){
+ #sl-global .sl-navwrap{gap:10px;padding:10px 16px}
+ html.sl-js #sl-global #sl-menu{display:inline-grid;margin-left:auto}
+ html.sl-js #sl-global #sl-nav{display:none;position:absolute;top:100%;left:0;right:0;max-height:min(72vh,580px);overflow:auto;background:#fff;box-shadow:0 12px 24px #142c432b;border-bottom:1px solid var(--sl-nav-line);padding:12px 16px;margin:0;flex-direction:column;align-items:stretch;gap:0}
+ html.sl-js #sl-global #sl-nav.open{display:flex}
+ #sl-global .sl-mega{width:100%}
+ #sl-global .sl-mega summary{justify-content:space-between}
+ #sl-global .sl-mega-panel{position:static;width:100%;max-width:none;min-width:0;box-shadow:none;margin-bottom:6px}
+ #sl-global .sl-controls{gap:6px}
+ html:not(.sl-js) #sl-global .sl-navwrap{flex-wrap:wrap}
+ html:not(.sl-js) #sl-global #sl-nav{flex:1 0 100%;flex-wrap:wrap;justify-content:flex-start}
+ .sl-admissions-2027 #cohorts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sl-admissions-2027 #cohorts article:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media(max-width:480px){
+ #sl-global .sl-navwrap{padding:9px 10px;gap:6px}
+ #sl-global .sl-brand{font-size:18px;letter-spacing:-.7px}
+ #sl-global #sl-menu,#sl-global .sl-controls button{width:40px;min-width:40px;height:44px;padding:0}
+ #sl-global .sl-controls{gap:5px}
+ .sl-admissions-2027 #cohorts{grid-template-columns:minmax(0,1fr)}
+ .sl-capabilities .card,.sectioncards .card{padding-right:48px}
+ .sl-portrait-strip{gap:6px}
+}
+@media print{#sl-global,#sl-back-top{display:none!important}}
+/* Keep the approved existing hero photograph while cropping its legacy-branded mug. */
+body:has(#main) .sl-premium-hero img{aspect-ratio:1.28;object-position:left center}

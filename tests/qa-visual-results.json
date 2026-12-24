@@ -1,0 +1,26 @@
+{
+  "passed": 5,
+  "failed": 0,
+  "results": [
+    {
+      "test": "Card arrows, tap sizes, portrait and retired ticker",
+      "status": "PASS"
+    },
+    {
+      "test": "GitHub Pages-style URL prefix, nested navigation, search and CSV",
+      "status": "PASS"
+    },
+    {
+      "test": "Mentor, inquiry and academy title/banner/footer visibility",
+      "status": "PASS"
+    },
+    {
+      "test": "Existing mentor filtering remains functional",
+      "status": "PASS"
+    },
+    {
+      "test": "Existing consulting filter remains functional",
+      "status": "PASS"
+    }
+  ]
+}
