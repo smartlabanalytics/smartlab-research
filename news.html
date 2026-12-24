@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>News | SMARTRIVIA Lab</title>
+<meta name="description" content="Research, recognition and academic life at SMARTRIVIA Lab.">
+<meta property="og:title" content="News | SMARTRIVIA Lab">
+<meta property="og:description" content="Research, recognition and academic life at SMARTRIVIA Lab.">
+<meta name="application-version" content="6.11">
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="minimal.css">
+<link rel="stylesheet" href="search-v56.css"><link rel="stylesheet" href="release-v603.css?v=603">
+<link rel="stylesheet" href="news-v610.css?v=610">
+<script defer src="csv-loader.js"></script>
+<script defer src="smartlab-ui.js?v=610"></script>
+<script defer src="search-v56.js?v=610"></script>
+<script type="module" src="news-v610.js?v=610"></script>
+</head>
+<body>
+<header id="sl-global" class="sl-global"><div class="sl-navwrap"><a class="sl-brand" href="index.html">SMART<span>RIVIA</span> Lab</a><button id="sl-menu" class="sl-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sl-nav">☰</button><nav id="sl-nav" aria-label="Main navigation"><a href="about.html">About</a><a href="research.html">Research</a><a href="mentorship.html">Academy</a><a href="consulting.html">Consulting</a><a href="opportunities.html">Join Us</a></nav><div class="sl-controls"><button id="sl-language-toggle" type="button" aria-label="Switch to Vietnamese">VI</button></div></div></header>
+<main id="news-app" class="sl-news-page">
+  <div class="sl-news-page-head">
+    <div class="eyebrow">SMARTRIVIA Lab</div>
+    <h1 id="news-title">News</h1>
+    <p id="news-description">Research, recognition and academic life at SMARTRIVIA Lab.</p>
+  </div>
+  <div class="sl-news-toolbar" id="news-toolbar" role="search" hidden>
+    <div class="sl-news-control"><label id="news-filter-label" for="news-category">Category</label><select id="news-category"><option value="">All categories</option></select></div>
+    <div class="sl-news-control"><label id="news-search-label" for="news-query">Search news</label><input type="search" id="news-query" maxlength="200" autocomplete="off"></div>
+    <button type="button" class="sl-news-button" id="news-clear">Reset</button>
+  </div>
+  <p class="sl-news-count" id="news-count" role="status"></p>
+  <div id="news-list"></div>
+  <article id="news-article" hidden></article>
+  <noscript><p>The interactive news archive requires JavaScript. You can still browse the <a href="catalog.html?section=achievements">recognition archive</a> and <a href="admissions-2027.html">admissions calendar</a>.</p></noscript>
+</main>
+<footer><strong>SMARTRIVIA Lab</strong> · <a href="index.html" data-en="Home" data-vi="Trang chủ">Home</a> · <a href="mailto:smartlab8696@gmail.com">smartlab8696@gmail.com</a></footer>
+</body></html>

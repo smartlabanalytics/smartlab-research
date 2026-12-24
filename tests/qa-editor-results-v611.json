@@ -1,0 +1,62 @@
+{
+  "passed": 14,
+  "failed": 0,
+  "results": [
+    {
+      "test": "Editor responsive at 5 widths and initial 4-record CSV load",
+      "status": "PASS"
+    },
+    {
+      "test": "WCSC sample extraction, duplicate pasted notice, accurate event date/status",
+      "status": "PASS"
+    },
+    {
+      "test": "Bilingual preview and plain-text rendering",
+      "status": "PASS"
+    },
+    {
+      "test": "Publish blocks missing date/source/review and unsafe URL",
+      "status": "PASS"
+    },
+    {
+      "test": "Draft stays private on public ZIP export; existing CSV records retained",
+      "status": "PASS"
+    },
+    {
+      "test": "Duplicate check against existing workspace prevents repeated WCSC post",
+      "status": "PASS"
+    },
+    {
+      "test": "Copy AI prompt and import validated bilingual JSON; reject unsafe source",
+      "status": "PASS"
+    },
+    {
+      "test": "Approved article + real image ZIP, CRC and exact old values; public News reads exported CSV",
+      "status": "PASS"
+    },
+    {
+      "test": "Private JSON session preserves records and attached image and restores export",
+      "status": "PASS"
+    },
+    {
+      "test": "Stale live CSV protection prevents accidental overwrite",
+      "status": "PASS"
+    },
+    {
+      "test": "Offline file:// editor, manual CSV import and export",
+      "status": "PASS"
+    },
+    {
+      "test": "Malformed CSV rejected without losing existing workspace",
+      "status": "PASS"
+    },
+    {
+      "test": "Editing keeps stable article ID and updates rather than appends",
+      "status": "PASS"
+    },
+    {
+      "test": "Public menu unchanged and four original published records only",
+      "status": "PASS"
+    }
+  ]
+}

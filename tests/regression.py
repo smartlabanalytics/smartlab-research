@@ -13,7 +13,7 @@ class QuietHandler(SimpleHTTPRequestHandler):
 server=ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=str(root)))
 Thread(target=server.serve_forever,daemon=True).start()
 base=f'http://127.0.0.1:{server.server_port}/'
-pages=['index.html','about.html','research.html','mentors.html','mentorship.html','mentorship-inquiry.html','directory.html','catalog.html','founder.html','projects.html','publications.html','opportunities.html','consulting.html','admissions-2027.html','supervision.html','verify.html','people.html','profile.html?member=phi-hung-nguyen','student-services/index.html']
+pages=['index.html','about.html','research.html','mentors.html','mentorship.html','mentorship-inquiry.html','directory.html','catalog.html','founder.html','projects.html','publications.html','opportunities.html','consulting.html','admissions-2027.html','supervision.html','verify.html','people.html','profile.html?member=phi-hung-nguyen','student-services/index.html','news.html']
 results=[]
 def check(name,fn):
  try:fn();results.append({'test':name,'status':'PASS'});print('PASS',name,flush=True)

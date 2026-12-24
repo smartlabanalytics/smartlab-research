@@ -1,0 +1,17 @@
+SMARTRIVIA LAB — V6.11 / News Editor & Publishing Workspace
+
+CUMULATIVE PATCH supports V6.0.2, V6.0.3 or V6.1.0.
+No intermediate update required. If on an older version, use FULL after backup.
+
+1. Back up your current repository and unpublished changes.
+2. Extract SMARTRIVIA_V6.11_PATCH.zip and copy all files into the exact matching repository-relative paths (root).
+3. Commit: SMARTRIVIA V6.11 – News Editor & Publishing Workspace
+4. Deploy via GitHub Pages, then hard-refresh the site.
+5. Open https://smartlabanalytics.github.io/smartlab-research/management/news-editor.html
+   (not included in public navigation; it has no authentication or server write).
+6. Load CSV, click WCSC example, create draft, verify previews, add a real date/source and review as needed.
+7. Use ZIP export, extract data/news.csv and assets/news/... and commit only intended public content.
+
+For offline use: open management/news-editor.html in an extracted FULL website directory, then load current data/news.csv manually (verify latest before exporting).
+
+See NEWS_EDITOR_GUIDE_V6.11.md. Do not commit private workspace JSON or put secret GitHub tokens/API keys into the public repository.

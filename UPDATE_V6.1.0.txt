@@ -1,0 +1,32 @@
+SMARTRIVIA LAB — V6.1.0 (News & Academic Updates)
+24 December 2026
+
+Recommended upgrade:
+- The cumulative PATCH supports either V6.0.2 or V6.0.3; it also includes all earlier V6.0.3 corrections.
+- Extract SMARTRIVIA_V6.1.0_PATCH.zip.
+- Copy the files into the same relative paths in the repository ROOT and replace matching paths.
+- Commit, e.g. "SMARTRIVIA V6.1.0 - News and academic updates".
+- Push to the GitHub Pages publishing branch, wait for deployment, then hard-refresh.
+- Test Home > Latest updates, About > News, each of the seven categories,
+  EN/VI toggle, search, direct links and mobile display.
+
+If you are on a version earlier than V6.0.2:
+- Use SMARTRIVIA_V6.1.0_FULL.zip for a complete website update, after backing up
+  your current repository and any changes. The cumulative patch assumes V6.0.2 or V6.0.3.
+- Do not upload either ZIP itself as the website.
+
+News maintenance:
+- Edit data/news.csv only, with bilingual fields and published status.
+- Add permitted images under assets/news/ if needed.
+- Read NEWS_EDITOR_GUIDE.md.
+- No secrets or private drafts in public GitHub Pages files.
+
+QA locally:
+  python tests/validate-news.py
+  python -m pip install playwright
+  python -m playwright install chromium
+  python tests/regression.py
+  python tests/visual-regression.py
+  python tests/news-regression.py
+
+Rollback: revert the V6.1.0 commit or restore the backup.

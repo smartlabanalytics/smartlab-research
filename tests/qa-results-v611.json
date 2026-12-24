@@ -1,0 +1,238 @@
+{
+  "passed": 58,
+  "failed": 0,
+  "results": [
+    {
+      "test": "Home layout 320px",
+      "status": "PASS"
+    },
+    {
+      "test": "Home layout 360px",
+      "status": "PASS"
+    },
+    {
+      "test": "Home layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "Home layout 653px",
+      "status": "PASS"
+    },
+    {
+      "test": "Home layout 768px",
+      "status": "PASS"
+    },
+    {
+      "test": "Home layout 1024px",
+      "status": "PASS"
+    },
+    {
+      "test": "Home layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "Home layout 1920px",
+      "status": "PASS"
+    },
+    {
+      "test": "index.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "index.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "about.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "about.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "research.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "research.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "mentors.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "mentors.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "mentorship.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "mentorship.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "mentorship-inquiry.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "mentorship-inquiry.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "directory.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "directory.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "catalog.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "catalog.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "founder.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "founder.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "projects.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "projects.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "publications.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "publications.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "opportunities.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "opportunities.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "consulting.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "consulting.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "admissions-2027.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "admissions-2027.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "supervision.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "supervision.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "verify.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "verify.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "people.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "people.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "profile.html?member=phi-hung-nguyen layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "profile.html?member=phi-hung-nguyen layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "student-services/index.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "student-services/index.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "news.html layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "news.html layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "Mobile menu, single Overview, search hit target and Escape",
+      "status": "PASS"
+    },
+    {
+      "test": "Search index, filters, Escape and focus",
+      "status": "PASS"
+    },
+    {
+      "test": "Vietnamese font, hero, route title/meta and locale persistence",
+      "status": "PASS"
+    },
+    {
+      "test": "Directory and catalogue — live CSV, filters, genuinely empty modules",
+      "status": "PASS"
+    },
+    {
+      "test": "Founder merge, recognition tabs and evidence modal",
+      "status": "PASS"
+    },
+    {
+      "test": "Certificate verification statuses and language",
+      "status": "PASS"
+    },
+    {
+      "test": "Mentorship form validation and bilingual input preservation",
+      "status": "PASS"
+    },
+    {
+      "test": "Back-to-top avoids footer and returns home",
+      "status": "PASS"
+    },
+    {
+      "test": "No-JavaScript homepage fallback",
+      "status": "PASS"
+    },
+    {
+      "test": "Admissions 13 cohorts, footer and locale",
+      "status": "PASS"
+    }
+  ]
+}

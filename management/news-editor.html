@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="application-version" content="6.11">
+<title>News Editor | SMARTRIVIA Lab V6.11</title>
+<link rel="icon" href="../logo.svg"><link rel="stylesheet" href="news-editor-v611.css">
+<script defer src="news-editor-core-v611.js"></script><script defer src="news-editor-v611.js"></script>
+</head>
+<body>
+<header class="editor-top"><div class="top-inner"><div><a class="brand" href="../index.html">SMART<span>RIVIA</span><small> Lab</small></a><span class="top-divider"></span><strong>News Editor</strong><span class="version">V6.11</span></div><a class="quiet-link" href="../news.html">Xem News công khai ↗</a></div></header>
+<main>
+<section class="intro"><div><h1>Biên tập và đăng tin</h1><p>Nhập thông báo, chuẩn hóa nội dung song ngữ và tạo gói cập nhật website.</p></div><div class="status-pill" id="db-status" role="status">Chưa tải CSV</div></section>
+<noscript><p class="notice">Bật JavaScript để sử dụng công cụ.</p></noscript>
+<div class="workspace">
+  <div class="work-main">
+    <section class="panel">
+      <div class="section-head"><h2>Nhập nội dung</h2><button type="button" id="example-btn" class="text-btn">Dùng ví dụ WCSC 2027</button></div>
+      <label for="raw">Thông báo, email acceptance hoặc bài viết gốc</label>
+      <textarea id="raw" rows="7" placeholder="Dán thông báo gốc tại đây…"></textarea>
+      <div class="actions"><button type="button" id="extract" class="primary">Tạo bản nháp tự động</button><button type="button" id="copy-prompt">Sao chép prompt AI</button><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" class="button">Mở ChatGPT ↗</a></div>
+      <p class="hint">Tạo bản nháp sử dụng quy tắc nhận diện chạy tại máy. Để AI biên tập tự do, sao chép prompt, dùng ChatGPT rồi dán JSON trả về. Không cần API key.</p>
+      <details class="ai-detail"><summary>Nhập kết quả JSON từ AI</summary><label for="ai-json">Dán toàn bộ đối tượng JSON</label><textarea id="ai-json" rows="4" placeholder="{ &quot;category&quot;: …, &quot;title_en&quot;: … }"></textarea><button type="button" id="import-ai">Điền kết quả vào bài</button></details>
+      <details id="prompt-box" hidden><summary>Prompt để sao chép thủ công</summary><textarea id="prompt-preview" rows="7" readonly></textarea></details>
+      <p id="import-status" class="message" role="status" aria-live="polite"></p>
+    </section>
+    <section class="panel">
+      <div class="section-head"><h2 id="form-title">Thông tin bài viết mới</h2><button type="button" id="new-btn" class="text-btn">Bài mới</button></div>
+      <form id="editor-form" novalidate>
+        <div class="row2"><div><label for="category">Chuyên mục</label><select id="category" name="category"></select></div><div><label for="date">Ngày đăng / năm <span class="hint-inline">(YYYY-MM-DD hoặc YYYY)</span></label><input id="date" name="date" placeholder="YYYY-MM-DD"><button type="button" id="today" class="text-btn mini">Dùng ngày hôm nay</button></div></div>
+        <div class="row2"><div><label for="id">Mã bài (ID)</label><input id="id" name="id" placeholder="wcsc-2027-genz-ai-services"></div><div><label for="status">Trạng thái</label><select id="status" name="status"><option value="draft">Nháp cục bộ</option><option value="published">Đã duyệt để xuất bản</option></select></div></div>
+        <div class="field-group"><h3>English</h3>
+        <label for="title_en">Tiêu đề English</label><input id="title_en" name="title_en" maxlength="250">
+        <label for="summary_en">Tóm tắt English</label><textarea id="summary_en" name="summary_en" rows="2"></textarea>
+        <label for="body_en">Nội dung English</label><textarea id="body_en" name="body_en" rows="5"></textarea></div>
+        <div class="field-group"><h3>Tiếng Việt</h3>
+        <label for="title_vi">Tiêu đề tiếng Việt</label><input id="title_vi" name="title_vi" maxlength="250">
+        <label for="summary_vi">Tóm tắt tiếng Việt</label><textarea id="summary_vi" name="summary_vi" rows="2"></textarea>
+        <label for="body_vi">Nội dung tiếng Việt</label><textarea id="body_vi" name="body_vi" rows="5"></textarea></div>
+        <div class="field-group"><h3>Minh chứng</h3>
+        <label for="source_url">URL nguồn chính thức / DOI / đường dẫn repo</label><input id="source_url" name="source_url" placeholder="https://…">
+        <div class="row2"><div><label for="source_label_en">Nhãn nguồn English</label><input id="source_label_en" name="source_label_en"></div><div><label for="source_label_vi">Nhãn nguồn tiếng Việt</label><input id="source_label_vi" name="source_label_vi"></div></div>
+        <label for="image-file">Ảnh minh chứng (tùy chọn, tối đa 8 MB)</label><input type="file" id="image-file" accept=".webp,.jpg,.jpeg,.png,.avif,image/webp,image/jpeg,image/png,image/avif">
+        <p id="image-note" class="hint">Ảnh mới sẽ đi cùng ZIP cập nhật; không tự tải lên GitHub.</p>
+        <label for="image">Đường dẫn ảnh (tùy chọn)</label><input id="image" name="image" placeholder="assets/news/my-news.webp">
+        <div class="row2"><div><label for="image_alt_en">Mô tả ảnh English</label><input id="image_alt_en" name="image_alt_en"></div><div><label for="image_alt_vi">Mô tả ảnh tiếng Việt</label><input id="image_alt_vi" name="image_alt_vi"></div></div>
+        </div>
+        <label class="check"><input id="featured" name="featured" type="checkbox"> Ưu tiên khi tin cùng ngày</label>
+        <label class="check"><input id="reviewed" type="checkbox"> Tôi đã kiểm tra nội dung, ngày, tình trạng công bố, nguồn và quyền sử dụng ảnh.</label>
+        <div id="form-message" role="alert" class="message"></div>
+        <div class="actions"><button type="submit" class="primary" id="save">Lưu vào kho làm việc</button><button id="delete" type="button" class="danger" hidden>Xóa bài đang sửa</button></div>
+      </form>
+    </section>
+  </div>
+  <aside class="work-side">
+    <section class="panel preview-panel"><div class="section-head"><h2>Xem trước</h2><div class="segmented" role="group" aria-label="Ngôn ngữ xem trước"><button type="button" id="preview-en" aria-pressed="true">EN</button><button type="button" id="preview-vi" aria-pressed="false">VI</button></div></div>
+      <div class="news-card" id="preview-card"><div id="preview-meta"></div><h3 id="preview-title"></h3><p id="preview-summary"></p><img id="preview-image" alt="" hidden><p class="preview-read">Read update →</p></div>
+      <details id="preview-details"><summary>Xem toàn bài</summary><div id="preview-body"></div><p id="preview-source"></p></details>
+      <p class="hint">Chỉ là xem trước. News công khai chưa thay đổi.</p>
+    </section>
+    <section class="panel"><div class="section-head"><h2>Kho News</h2><span id="count" class="count">0 bài</span></div>
+      <div class="actions"><button type="button" id="load-live">Tải CSV hiện tại</button><label for="csv-file" class="button">Mở CSV trên máy</label><input type="file" id="csv-file" accept=".csv,text/csv" class="sr-only"></div>
+      <p id="db-message" class="hint" role="status"></p>
+      <label for="filter">Tìm bài để sửa</label><input id="filter" type="search" placeholder="Tên, ID, chuyên mục…">
+      <ul id="records" class="records"></ul>
+    </section>
+    <section class="panel export-panel"><h2>Gói cập nhật GitHub</h2>
+      <p>Xuất bài đã duyệt cùng dữ liệu cũ, kèm các ảnh mới từ phiên làm việc này.</p>
+      <button type="button" id="export-zip" class="primary full" disabled>Tải ZIP cập nhật News</button>
+      <button type="button" id="export-csv" class="full" disabled>Tải riêng news.csv</button><a class="button full" href="https://github.com/smartlabanalytics/smartlab-research" target="_blank" rel="noopener noreferrer">Mở repository GitHub ↗</a>
+      <button type="button" id="save-workspace" class="full" disabled>Lưu phiên làm việc riêng (JSON)</button>
+      <label for="workspace-file" class="button full">Mở phiên làm việc JSON</label><input type="file" id="workspace-file" accept=".json,application/json" class="sr-only">
+      <p id="export-message" class="message" role="status"></p>
+      <p class="hint">Nháp mới được giữ trong phiên làm việc và không xuất ra ZIP công khai. Các nháp có sẵn trong CSV nguồn được giữ nguyên. Không commit JSON riêng tư. Giải nén ZIP rồi commit CSV và ảnh lên repository.</p>
+    </section>
+  </aside>
+</div>
+</main>
+<footer>SMARTRIVIA Lab · Quản trị cục bộ, không phải hệ thống đăng nhập hay CMS máy chủ.</footer>
+</body></html>

@@ -1,0 +1,94 @@
+{
+  "passed": 22,
+  "failed": 0,
+  "results": [
+    {
+      "test": "News archive layout 320px",
+      "status": "PASS"
+    },
+    {
+      "test": "News archive layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "News archive layout 768px",
+      "status": "PASS"
+    },
+    {
+      "test": "News archive layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "News archive layout 1920px",
+      "status": "PASS"
+    },
+    {
+      "test": "News article layout 320px",
+      "status": "PASS"
+    },
+    {
+      "test": "News article layout 390px",
+      "status": "PASS"
+    },
+    {
+      "test": "News article layout 1280px",
+      "status": "PASS"
+    },
+    {
+      "test": "Homepage: three updates, five menu groups, locale and route-safe mounting",
+      "status": "PASS"
+    },
+    {
+      "test": "Nested page navigation and active menu highlight",
+      "status": "PASS"
+    },
+    {
+      "test": "All seven category filters, honest empty states, URL state and reset",
+      "status": "PASS"
+    },
+    {
+      "test": "Bilingual accent-insensitive search, category combination and language persistence",
+      "status": "PASS"
+    },
+    {
+      "test": "Shareable article link, evidence, localized headline/meta and return filters",
+      "status": "PASS"
+    },
+    {
+      "test": "Invalid article ID handled gracefully",
+      "status": "PASS"
+    },
+    {
+      "test": "Copy article link copies canonical article URL",
+      "status": "PASS"
+    },
+    {
+      "test": "Global Search indexes published articles with direct links",
+      "status": "PASS"
+    },
+    {
+      "test": "Draft excluded from archive, direct article view and global search",
+      "status": "PASS"
+    },
+    {
+      "test": "Newly published CSV article automatically appears on homepage",
+      "status": "PASS"
+    },
+    {
+      "test": "News body/title treats CSV as plain text, not HTML",
+      "status": "PASS"
+    },
+    {
+      "test": "Unsafe source URL rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "CSV access failure, readable error state and retry",
+      "status": "PASS"
+    },
+    {
+      "test": "No-JavaScript homepage entry link and news fallback",
+      "status": "PASS"
+    }
+  ]
+}

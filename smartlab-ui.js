@@ -1,4 +1,4 @@
-/* Shared, progressive-enhancement navigation — SMARTRIVIA 6.0.3 */
+/* Shared, progressive-enhancement navigation — SMARTRIVIA 6.1.0 */
 (() => {
   'use strict';
   const base = new URL('.', document.currentScript.src);
@@ -9,7 +9,7 @@
   const persist = v => {try {localStorage.setItem('smartlab-language',v);} catch {}};
   const groups = [
     ['about','About','Giới thiệu',[
-      ['Overview','Tổng quan','index.html#about'],['Our story','Lịch sử hình thành','about.html'],['Founders & Academic Leadership','Nhà sáng lập và lãnh đạo học thuật','founder.html'],['Achievements','Thành tích','catalog.html?section=achievements'],['Recognition','Ghi nhận','catalog.html?section=recognition'],['Portfolio','Hồ sơ năng lực','catalog.html?section=portfolio'],['Mentors','Cố vấn','mentors.html'],['Members & Alumni','Thành viên và cựu học viên','people.html'],['Supervision','Hướng dẫn','supervision.html'],['Partners','Đối tác','catalog.html?section=partners']]],
+      ['Overview','Tổng quan','index.html#about'],['Our story','Lịch sử hình thành','about.html'],['News','Tin tức','news.html'],['Founders & Academic Leadership','Nhà sáng lập và lãnh đạo học thuật','founder.html'],['Achievements','Thành tích','catalog.html?section=achievements'],['Recognition','Ghi nhận','catalog.html?section=recognition'],['Portfolio','Hồ sơ năng lực','catalog.html?section=portfolio'],['Mentors','Cố vấn','mentors.html'],['Members & Alumni','Thành viên và cựu học viên','people.html'],['Supervision','Hướng dẫn','supervision.html'],['Partners','Đối tác','catalog.html?section=partners']]],
     ['research','Research','Nghiên cứu',[
       ['Overview','Tổng quan','index.html#research'],['Research Areas & Methods','Lĩnh vực và phương pháp','research.html'],['Research Projects','Dự án nghiên cứu','projects.html'],['Publications','Công trình','publications.html'],['Open Science','Khoa học mở','catalog.html?section=open']]],
     ['academy','Academy','Đào tạo',[
@@ -53,7 +53,7 @@
           const sum=document.createElement('summary');sum.textContent=t(en,vi);d.append(sum);
           const panel=document.createElement('div');panel.className='sl-mega-panel';
           for(const [a,b,url] of links){const l=document.createElement('a');l.href=new URL(url,base);l.textContent=t(a,b);
-            if(l.pathname===location.pathname&&l.search===location.search&&l.hash===location.hash){l.setAttribute('aria-current','page');sum.classList.add('sl-current')}
+            if(l.pathname===location.pathname&&((url==='news.html')||(l.search===location.search&&l.hash===location.hash))){l.setAttribute('aria-current','page');sum.classList.add('sl-current')}
             panel.append(l);}
           d.append(panel);nav.append(d);
           d.addEventListener('toggle',()=>{if(d.open)nav.querySelectorAll('details[open]').forEach(x=>{if(x!==d)x.open=false})});
